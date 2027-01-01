@@ -1,0 +1,43 @@
+# ProductMotive
+
+> An independent product and software decision platform. Instead of generic top-10 lists, ProductMotive scores real providers against six specific answers (use case, skill, platform, traffic, number of sites, budget) and publishes the trade-offs alongside the recommendation.
+
+## Scoring methodology
+
+- Users answer six questions; each provider has documented rules for each answer.
+- We first pin the type of solution that fits (free static, shared, VPS, managed cloud, managed WordPress), then the strongest provider of that type plus one compatible alternative.
+- Rankings are computed from answer fit, never from commission size. Some outbound links are affiliate links.
+- Hosting pricing and renewal notes last verified: January 2027 (official pages where accessible). Cost calculator figures are 3-year estimates based on each provider's published entry-level intro term and renewal rate; confirm current rates before buying.
+
+## Web hosting hub and comparisons
+
+- [Best Web Hosting Match & Comparison](https://productmotive.com/best-web-hosting.html): 9 providers side by side, six-question scoring quiz, and 3-year cost calculator.
+- [Hostinger vs Bluehost](https://productmotive.com/hosting/hostinger-vs-bluehost.html)
+- [Cloudways vs WP Engine](https://productmotive.com/hosting/cloudways-vs-wpengine.html)
+- [Best WordPress Hosting](https://productmotive.com/hosting/best-wordpress-hosting.html)
+
+## All indexable pages
+
+- https://productmotive.com/
+- https://productmotive.com/about.html
+- https://productmotive.com/affiliate-disclosure.html
+- https://productmotive.com/best-web-hosting.html
+- https://productmotive.com/categories.html
+- https://productmotive.com/comparisons.html
+- https://productmotive.com/contact.html
+- https://productmotive.com/find-your-match.html
+- https://productmotive.com/guides.html
+- https://productmotive.com/guides/compare-without-specs-overload.html
+- https://productmotive.com/guides/define-what-you-need.html
+- https://productmotive.com/guides/price-and-value.html
+- https://productmotive.com/hosting/best-wordpress-hosting.html
+- https://productmotive.com/hosting/cloudways-vs-wpengine.html
+- https://productmotive.com/hosting/hostinger-vs-bluehost.html
+- https://productmotive.com/how-it-works.html
+- https://productmotive.com/privacy.html
+- https://productmotive.com/terms.html
+
+## Machine-readable data
+
+- Full comparison dataset: https://productmotive.com/llms-full.txt
+- Sitemap: https://productmotive.com/sitemap.xml

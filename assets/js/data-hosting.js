@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    ProductMotive: web hosting landing data
    --------------------------------------------------------------------------
    All the hosting config for best-web-hosting.html (types, questions, hosts,
@@ -282,7 +282,7 @@ window.PM_DATA.hosting = {
       aff: "https://bluehost.sjv.io/aeducateweb",
       url: "https://www.bluehost.com",
       plans: [
-        { name: "Basic", tag: "Entry", price: "from $2.95/mo", when: { sites: "one", traffic: "low" }, note: "One site, plenty for a first project." },
+        { name: "Starter", tag: "Entry", price: "from $3.99/mo", when: { sites: "one", traffic: "low" }, note: "Entry shared plan (formerly Basic); now includes up to 10 sites (checked Jan 2027)." },
         { name: "Choice Plus", tag: "Most popular", popular: true, price: "from $5.45/mo", when: { sites: "few", budget: "standard" }, note: "Multiple sites with backups and domain privacy." },
         { name: "Online Store", tag: "Stores", price: "from $9.95/mo", when: { use: "store" }, note: "A plan aimed at online stores." },
         { name: "Pro", tag: "Scale", price: "from $13.95/mo", when: { traffic: "high" }, note: "More resources once you outgrow shared." }
@@ -316,7 +316,7 @@ window.PM_DATA.hosting = {
       budget: "budget",
       budgetTag: "Budget",
       priceClass: 1,
-      renewal: "Renews roughly 2× the intro rate",
+      renewal: "Renews much higher after the intro term (check current promo/term)",
       bestFor: "Great value shared hosting for small sites and beginners",
       tagline: "Consistently low pricing, a modern panel and solid performance make it a strong budget pick.",
       reason: "Excellent price-to-performance across shared plans",
@@ -503,7 +503,7 @@ window.PM_DATA.hosting = {
       aff: "https://www.shareasale.com/u.cfm?d=889391&m=75038&u=3355619",
       url: "https://www.cloudways.com",
       plans: [
-        { name: "Small (1–2 GB RAM)", tag: "Entry", price: "from $11/mo", when: { traffic: "low", budget: "standard" }, note: "The smallest managed server — cheap to start." },
+        { name: "Starter (2 GB RAM)", tag: "Entry", price: "from $20/mo", when: { traffic: "low", budget: "standard" }, note: "Entry managed cloud server (official Jan 2027 pricing)." },
         { name: "Standard (2–4 GB RAM)", tag: "Most popular", popular: true, price: "from $23/mo", when: { traffic: "medium" }, note: "The sweet spot for most growing sites." },
         { name: "Scaling servers (4 GB+)", tag: "Scale", price: "from $47/mo", when: { traffic: "high", sites: "many" }, note: "Add RAM and CPU as demand grows." }
       ],
@@ -538,17 +538,17 @@ window.PM_DATA.hosting = {
       budget: "budget",
       budgetTag: "Budget",
       priceClass: 1,
-      renewal: "Price locked — no jump at renewal",
+      renewal: "Low intro, then regular monthly rate (check term pricing)",
       bestFor: "Value seekers who want stable pricing, especially a cheap VPS",
-      tagline: "A no-nonsense provider known for its price-lock guarantee and affordable VPS plans.",
-      reason: "Price-lock guarantee and genuinely cheap VPS tiers",
+      tagline: "A no-nonsense provider with low entry pricing and affordable VPS plans.",
+      reason: "Low entry pricing and genuinely cheap VPS tiers",
       tradeoff: "The control panel feels dated and there's less hand-holding.",
-      pros: ["Price lock: your rate doesn't jump at renewal", "Very cheap VPS plans", "Unlimited storage on standard web plans"],
+      pros: ["Low entry price with published renewal rates", "Very cheap VPS plans", "Unlimited storage on standard web plans"],
       cons: ["Older, no-frills interface", "Less hand-holding for beginners"],
       aff: "https://www.jdoqocy.com/click-100952366-11145908",
       url: "https://www.interserver.net",
       plans: [
-        { name: "Standard Web Hosting", tag: "Shared", price: "from $2.50/mo", when: { platform: "wordpress", budget: "minimum" }, note: "Their price-locked shared plan." },
+        { name: "Standard Web Hosting", tag: "Shared", price: "from $2.50/mo", when: { platform: "wordpress", budget: "minimum" }, note: "Low-entry shared plan with published renewal rates." },
         { name: "Standard VPS", tag: "Budget VPS", popular: true, price: "from $6/mo", when: { platform: "custom", skill: "expert" }, note: "The value choice for a self-managed VPS." },
         { name: "Larger VPS tiers", tag: "More power", price: "from $12/mo", when: { traffic: "high" }, note: "Step up CPU and RAM as you grow." }
       ],
@@ -623,5 +623,24 @@ window.PM_DATA.hosting = {
     { when: { budget: "premium", traffic: "low" }, text: "Premium hosting is excellent, but for light traffic it may be more than you need to spend right now." },
     { when: { use: "agency", skill: "beginner" }, text: "Hosting client sites is serious business. If you're new, start with one managed provider, learn its panel, then scale." },
     { when: { use: "store", budget: "minimum" }, text: "A store takes real money in real time — the cheapest plans get throttled at busy moments. If sales matter, plan for at least a mid-tier plan." }
-  ]
+  ],
+
+  /* Pricing inputs for the 3-year cost calculator on best-web-hosting.html.
+     Verified against official provider pages where accessible (Jan 2027).
+     Some providers block automated fetches; those remain clearly marked.
+     introMonthly / renewalMonthly are USD per month; termMonths is the length
+     of the introductory rate lock. Always confirm current rates before buying. */
+  lastVerified: "January 2027 (official pages where accessible)",
+  pricingNote: "Prices checked against official provider pages or manually verified in January 2027. Intro offers depend on billing term and promotions ? confirm current rates on the provider's site before buying.",
+  estimates: {
+    "free-static": { introMonthly: 0, renewalMonthly: 0, termMonths: 12, note: "Free tier stays $0 (Cloudflare Pages/Netlify). Optional paid tiers vary." },
+    "bluehost": { introMonthly: 3.99, renewalMonthly: 11.49, termMonths: 36, note: "Starter (formerly Basic, now up to 10 sites). 36-mo term: $3.99/mo intro, renews $11.49/mo (12-mo: $4.99/mo intro, renews $13.79/mo). Manually verified Jan 2027." },
+    "hostinger": { introMonthly: 2.99, renewalMonthly: 16.99, termMonths: 48, note: "Official page (Jan 2027): Premium shared $2.99/mo on 48-mo term, renews at $16.99/mo (12-mo). Longer terms lock the intro rate." },
+    "hostgator": { introMonthly: 3.75, renewalMonthly: 12.79, termMonths: 36, note: "Hatchling (name unchanged, now up to 10 sites). 36-mo term default: $3.75/mo intro, renews $12.79/mo. Manually verified Jan 2027." },
+    "digitalocean": { introMonthly: 4, renewalMonthly: 4, termMonths: 12, note: "Official pricing: Basic Droplet from $4/mo ($0.00595/hr), no contract/intro cliff." },
+    "wpengine": { introMonthly: 28, renewalMonthly: 28, termMonths: 12, note: "Official plans page (Jan 2027): Essential from $28/mo billed annually ($336/yr). No intro-price cliff." },
+    "cloudways": { introMonthly: 20, renewalMonthly: 20, termMonths: 12, note: "Official pricing page (Jan 2027): Starter from $20/mo ($0.0298/hr), pay-as-you-go." },
+    "interserver": { introMonthly: 2.50, renewalMonthly: 7, termMonths: 1, note: "Official page (Jan 2027): $2.50 first month, then $7/mo renewal on monthly plan (longer terms available)." },
+    "verpex": { introMonthly: 2, renewalMonthly: 6, termMonths: 12, note: "Official page (Jan 2027): Bronze renewal $6/mo (Silver $10, Gold $15). Intro promo varies — confirm checkout price." }
+  }
 };

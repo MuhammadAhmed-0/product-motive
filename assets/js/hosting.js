@@ -26,6 +26,12 @@
 
   function byId(id) { return document.getElementById(id); }
 
+  /* Append a placement SubID so affiliate dashboards show which UI element converts. */
+  function withSubId(url, placement) {
+    if (!url || !placement) return url;
+    return url + (url.indexOf("?") === -1 ? "?" : "&") + "subId1=" + encodeURIComponent(placement);
+  }
+
   var panels = Array.prototype.slice.call(document.querySelectorAll("[data-hz-panel]"));
   var stepBox = byId("hz-steps");
   var countEl = byId("hz-count");
@@ -351,10 +357,10 @@
     return wrap;
   }
 
-  function ctaLink(host, plan) {
+  function ctaLink(host, plan, placement) {
     var a = document.createElement("a");
     a.className = "btn btn--primary match-cta";
-    a.href = host.aff || host.url;
+    a.href = withSubId(host.aff || host.url, placement);
     a.target = "_blank";
     a.rel = host.aff ? "sponsored nofollow noopener" : "nofollow noopener";
     var text = host.cta || ("Get " + host.name);
@@ -423,7 +429,7 @@
 
     art.appendChild(buildPlanBox(host));
 
-    art.appendChild(ctaLink(host, topPlan(host)));
+    art.appendChild(ctaLink(host, topPlan(host), "quiz-top"));
     return art;
   }
 
@@ -554,7 +560,7 @@
   /* Comparison table ------------------------------------------------------- */
 
   function renderCompare() {
-    if (!cmpBody) return;
+    if (!cmpBody || cmpBody.getAttribute("data-pm-static") === "true") return;
     cmpBody.textContent = "";
     hosts.forEach(function (host) {
       var tr = document.createElement("tr");
@@ -595,7 +601,7 @@
       tdCta.setAttribute("data-label", "Get started");
       var a = document.createElement("a");
       a.className = "btn btn--sm btn--primary";
-      a.href = host.aff || host.url;
+      a.href = withSubId(host.aff || host.url, "cmp-table");
       a.target = "_blank";
       a.rel = host.aff ? "sponsored nofollow noopener" : "nofollow noopener";
       a.textContent = host.cta || "Get started";
@@ -614,7 +620,7 @@
   /* Host cards ------------------------------------------------------------- */
 
   function renderHosts() {
-    if (!hostGrid) return;
+    if (!hostGrid || hostGrid.getAttribute("data-pm-static") === "true") return;
     hostGrid.textContent = "";
     hosts.forEach(function (host) {
       var card = document.createElement("article");
@@ -659,7 +665,7 @@
       body.appendChild(ulCons);
       card.appendChild(body);
 
-      card.appendChild(ctaLink(host));
+      card.appendChild(ctaLink(host, null, "card-grid"));
       hostGrid.appendChild(card);
     });
   }

@@ -1136,3 +1136,68 @@ h3 {
 @media (pointer: coarse) {
   .choice, .budget-chip, .faq-item summary { min-height: 52px; }
 }
+
+/* 20. SEO / AEO additions: TL;DR, cost calculator, spoke links ------------- */
+
+.section--tight { padding-block: clamp(18px, 3vw, 32px); }
+
+.tldr-box {
+  border-color: var(--accent-line);
+  background: var(--accent-tint);
+}
+.tldr-box p { margin: 0; color: var(--ink); }
+.tldr-box p + p { margin-top: 10px; }
+.tldr-label {
+  font-size: .8125rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent-strong);
+}
+
+.calc-shell {
+  display: grid; grid-template-columns: minmax(240px, 320px) 1fr; gap: 24px;
+  padding: clamp(20px, 3vw, 32px);
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--r-lg); box-shadow: var(--shadow-sm);
+}
+.calc-controls { display: flex; flex-direction: column; gap: 16px; }
+.calc-field { display: flex; flex-direction: column; gap: 6px; }
+.calc-field label, .calc-check {
+  font-size: .875rem; font-weight: 600; color: var(--ink-2);
+}
+.calc-field select {
+  width: 100%; padding: 10px 12px; font: inherit; font-size: .9375rem;
+  color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line-strong); border-radius: var(--r-sm);
+}
+.calc-check { display: flex; align-items: center; gap: 9px; font-weight: 500; cursor: pointer; }
+.calc-check input { width: 17px; height: 17px; accent-color: var(--accent); }
+
+.calc-output { display: flex; flex-direction: column; gap: 18px; }
+.calc-head h3 { margin: 0 0 4px; font-size: 1.25rem; }
+.calc-note { margin: 0; font-size: .9375rem; color: var(--ink-3); }
+.calc-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.calc-stat {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 14px 16px; background: var(--surface-2);
+  border: 1px solid var(--line); border-radius: var(--r-md);
+}
+.calc-stat--total { background: var(--accent-tint); border-color: var(--accent-line); }
+.calc-stat-label { font-size: .75rem; font-weight: 600; color: var(--ink-3); }
+.calc-stat-value { font-size: 1.375rem; line-height: 1.2; color: var(--ink); }
+.calc-stat--total .calc-stat-value { color: var(--accent-strong); }
+.calc-subhead { margin-top: clamp(28px, 4vw, 44px); margin-bottom: 16px; }
+
+.spoke-list {
+  list-style: none; margin: clamp(24px, 4vw, 36px) 0 0; padding: 0;
+  display: grid; gap: 12px;
+}
+.spoke-list li a {
+  display: block; padding: 16px 20px;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--r-md); font-weight: 600; color: var(--ink);
+  text-decoration: none;
+}
+.spoke-list li a:hover { border-color: var(--accent-line); color: var(--accent-strong); }
+
+@media (max-width: 760px) {
+  .calc-shell { grid-template-columns: 1fr; }
+}

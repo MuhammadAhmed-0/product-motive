@@ -1,0 +1,80 @@
+# ProductMotive — Web Hosting Comparison Dataset (3-Year Cost Model)
+
+Last verified: January 2027 (official pages where accessible). Prices are entry-level USD/month; 3-year totals assume each provider's intro rate for its published intro term (capped at 36 months), then the stated renewal rate. Intro offers depend on billing term and promotions — confirm current rates with each provider before buying.
+
+| Provider | Type | Intro /mo | Est. renewal /mo | 3-year total (est.) | Renewal reality | Best for | Main trade-off |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Free static hosting | Free static (CDN) | $0 | $0 | $0 | Free — nothing to renew | Static sites, portfolios and simple landing pages that shouldn't cost anything | No server-side code — PHP, databases and app logic need a different host. |
+| Bluehost | Shared & WordPress | $3.99 | $11.49 | $143.64 | Renews higher after the intro term | WordPress beginners who want an easy first host | Renewal prices rise after the intro term, and the dashboard pushes upsells. |
+| Hostinger | Shared, VPS & Cloud | $2.99 | $16.99 | $107.64 | Renews much higher after the intro term (check current promo/term) | Great value shared hosting for small sites and beginners | Support is chat-only on the cheapest tiers. |
+| HostGator | Shared hosting | $3.75 | $12.79 | $135 | Renews higher after the intro term | Budget shared hosting for simple sites and small blogs | Intro pricing renews higher and performance is mid-tier. |
+| DigitalOcean | Cloud VPS | $4 | $4 | $144 | Hourly billing, no contract | Developers who want simple, per-hour cloud servers | You run and maintain the server yourself. |
+| WP Engine | Managed WordPress | $28 | $28 | $1008 | Annual plates typically, no intro-price games | Business or store WordPress sites that need premium managed hosting | The most expensive option here, and WordPress-only. |
+| Cloudways | Managed cloud VPS | $20 | $20 | $720 | Hourly, pay-as-you-go | Growing sites and agencies that want managed cloud without the sysadmin work | Pay-as-you-go costs can run higher than shared hosting. |
+| InterServer | Shared & VPS | $2.50 | $7 | $247.50 | Low intro, then regular monthly rate (check term pricing) | Value seekers who want stable pricing, especially a cheap VPS | The control panel feels dated and there's less hand-holding. |
+| Verpex | Shared hosting | $2 | $6 | $168 | Renewal-friendly pricing | Budget shared hosting with renewal-friendly pricing and global data centres | A younger brand with a shorter track record. |
+
+## Provider notes
+
+### Free static hosting
+
+- Cloudflare Pages, Netlify and GitHub Pages host plain HTML/CSS sites free, with free SSL and a built-in CDN.
+- Pros: $0/month on generous free tiers; Free SSL and a global CDN; Deploy by drag-and-drop (Netlify) or git push.
+- Cons: No PHP, MySQL or server-side logic; Free tiers cap bandwidth and build minutes.
+- Plans: Free tier ($0/mo); Pro tier (optional) (from $5/mo).
+
+### Bluehost
+
+- A beginner-friendly shared host with a strong WordPress focus and 24/7 support.
+- Pros: One-click WordPress plus guided setup; Free domain name and CDN on most plans; 24/7 phone and chat support.
+- Cons: Renewal pricing is higher than the promo rate; Plans get pricey once you need more resources.
+- Plans: Starter (from $3.99/mo); Choice Plus (from $5.45/mo); Online Store (from $9.95/mo); Pro (from $13.95/mo).
+
+### Hostinger
+
+- Consistently low pricing, a modern panel and solid performance make it a strong budget pick.
+- Pros: Some of the lowest prices around; Modern, fast custom control panel; LiteSpeed servers for snappy sites.
+- Cons: Support is chat-only at budget tier; Higher tiers oversell what small sites need.
+- Plans: Single (from $2.99/mo); Premium (from $3.99/mo); Business (from $4.99/mo); Cloud Startup (from $9.99/mo).
+
+### HostGator
+
+- A familiar cPanel shared host with cheap intro plans and a long money-back window.
+- Pros: Low intro pricing; 45-day money-back guarantee; cPanel plus free site migration.
+- Cons: Renewal pricing jumps; Shared neighbours can slow you down under spikes.
+- Plans: Hatchling (from $3.75/mo); Baby (from $4.50/mo); Business (from $6.25/mo).
+
+### DigitalOcean
+
+- Predictable, transparently-priced cloud droplets for developers building real apps.
+- Pros: Simple pricing billed per hour; Fast SSD droplets in many regions; Excellent docs and an app platform.
+- Cons: Assumes comfort with the command line; No hand-holding support tier for beginners.
+- Plans: Basic Droplet (from $4/mo); General Purpose Droplet (from $12/mo); App Platform (from $5/mo); CPU Optimized Droplet (from $24/mo).
+
+### WP Engine
+
+- Best-in-class managed WordPress — speed, security and support at a premium.
+- Pros: Managed security, backups and updates; Fast at scale for WordPress; Staging sites and expert support.
+- Cons: Premium pricing; WordPress sites only.
+- Plans: Startup (from $20/mo); Professional (from $40/mo); Growth (from $77/mo).
+
+### Cloudways
+
+- Managed VPS on top of AWS, DigitalOcean and Google Cloud — cloud power without running a server.
+- Pros: Pick your cloud provider (AWS, DigitalOcean, more); Staging, backups and monitoring built in; Great fit for WordPress and PHP apps.
+- Cons: Costs grow with usage; Feels advanced for absolute beginners.
+- Plans: Starter (2 GB RAM) (from $20/mo); Standard (2–4 GB RAM) (from $23/mo); Scaling servers (4 GB+) (from $47/mo).
+
+### InterServer
+
+- A no-nonsense provider with low entry pricing and affordable VPS plans.
+- Pros: Low entry price with published renewal rates; Very cheap VPS plans; Unlimited storage on standard web plans.
+- Cons: Older, no-frills interface; Less hand-holding for beginners.
+- Plans: Standard Web Hosting (from $2.50/mo); Standard VPS (from $6/mo); Larger VPS tiers (from $12/mo).
+
+### Verpex
+
+- Cheap shared hosting with free migrations and servers on several continents.
+- Pros: Cheap plans with renewal-friendly pricing; Free site migration; Data centres across multiple continents.
+- Cons: Newer provider, shorter history; Fewer advanced developer features.
+- Plans: Entry shared plan (from $2/mo); Multi-site shared plan (from $4/mo); Higher / business tier (from $6/mo).

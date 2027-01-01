@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -109,6 +109,40 @@
   }
   </script>
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Web hosts compared by ProductMotive",
+    "description": "Eight paid hosting providers plus free static hosting, scored against six quiz answers.",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Free static hosting" },
+      { "@type": "ListItem", "position": 2, "name": "Bluehost" },
+      { "@type": "ListItem", "position": 3, "name": "Hostinger" },
+      { "@type": "ListItem", "position": 4, "name": "HostGator" },
+      { "@type": "ListItem", "position": 5, "name": "DigitalOcean" },
+      { "@type": "ListItem", "position": 6, "name": "WP Engine" },
+      { "@type": "ListItem", "position": 7, "name": "Cloudways" },
+      { "@type": "ListItem", "position": 8, "name": "InterServer" },
+      { "@type": "ListItem", "position": 9, "name": "Verpex" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://productmotive.com/best-web-hosting.html#webpage",
+    "url": "https://productmotive.com/best-web-hosting.html",
+    "name": "Best Web Hosting Guide &amp; Match for Your Site",
+    "datePublished": "2026-09-25",
+    "dateModified": "2026-12-31",
+    "publisher": { "@id": "https://productmotive.com/#organization" },
+    "about": { "@type": "Thing", "name": "Web hosting" }
+  }
+  </script>
+
   <link rel="icon" href="assets/img/favicon.ico">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -171,6 +205,18 @@
       </div>
     </section>
 
+    <!-- Quick verdict: extractable answer for Google AI Overviews and LLM citation -->
+    <!-- PM:STATIC:TLDR -->
+<section class="section section--tight" aria-labelledby="tldr-title">
+  <div class="container">
+    <div class="callout tldr-box">
+      <p class="tldr-label" id="tldr-title">Quick verdict · Last verified January 2027 (official pages where accessible)</p>
+      <p>For a simple static site, Cloudflare Pages is free ($0/mo). For a budget WordPress blog, Hostinger is a strong value pick (from $2.99/mo on a long-term promo; renews much higher ? check the current term). For growing stores or agencies, Cloudways (from $20/mo, pay-as-you-go) avoids shared-server slowdowns, while WP Engine suits premium managed WordPress (from $28/mo billed annually). InterServer is cheap to start ($2.50 first month, then $7/mo on the monthly plan). Answer six questions for your exact match.</p>
+    </div>
+  </div>
+</section>
+<!-- PM:STATIC:END -->
+
     <!-- Quiz -->
     <section class="section section--quiz" aria-labelledby="quiz-title">
       <div class="container">
@@ -194,7 +240,7 @@
                     <li><a href="https://www.digitalocean.com">DigitalOcean</a> — cloud VPS for developers</li>
                     <li><a href="https://wpengine.com">WP Engine</a> — premium managed WordPress</li>
                     <li><a href="https://www.cloudways.com">Cloudways</a> — managed cloud VPS</li>
-                    <li><a href="https://www.interserver.net">InterServer</a> — price-lock shared and VPS</li>
+                    <li><a href="https://www.interserver.net">InterServer</a> — low-entry shared and VPS (published renewal rates)</li>
                     <li><a href="https://www.verpex.com">Verpex</a> — budget shared with global data centres</li>
                   </ul>
                 </div>
@@ -303,13 +349,200 @@
                 <th><span class="sr-only">Get started</span></th>
               </tr>
             </thead>
-            <tbody id="cmp-body">
-              <tr><td colspan="6"><p class="prose" style="margin:0">Loading hosts…</p></td></tr>
+            <tbody id="cmp-body" data-pm-static="true">
+              <!-- PM:STATIC:CMP-ROWS -->
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#0E7A4D" aria-hidden="true">F</span><strong>Free static hosting</strong></div></td>
+  <td data-label="Type">Free static (CDN)</td>
+  <td data-label="Best for">Static sites, portfolios and simple landing pages that shouldn&#39;t cost anything</td>
+  <td data-label="Skill">Beginner–mid</td>
+  <td data-label="Budget">Free<span class="cmp-renew">Free — nothing to renew</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://pages.cloudflare.com?subId1=cmp-table" target="_blank" rel="nofollow noopener">Host it free</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#2B65EC" aria-hidden="true">B</span><strong>Bluehost</strong></div></td>
+  <td data-label="Type">Shared &amp; WordPress</td>
+  <td data-label="Best for">WordPress beginners who want an easy first host</td>
+  <td data-label="Skill">Beginner</td>
+  <td data-label="Budget">Standard<span class="cmp-renew">Renews higher after the intro term</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://bluehost.sjv.io/aeducateweb?subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#673DE6" aria-hidden="true">H</span><strong>Hostinger</strong></div></td>
+  <td data-label="Type">Shared, VPS &amp; Cloud</td>
+  <td data-label="Best for">Great value shared hosting for small sites and beginners</td>
+  <td data-label="Skill">Beginner–mid</td>
+  <td data-label="Budget">Budget<span class="cmp-renew">Renews much higher after the intro term (check current promo/term)</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://hostinger.sjv.io/aeducateweb?subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#F18C33" aria-hidden="true">G</span><strong>HostGator</strong></div></td>
+  <td data-label="Type">Shared hosting</td>
+  <td data-label="Best for">Budget shared hosting for simple sites and small blogs</td>
+  <td data-label="Skill">Beginner</td>
+  <td data-label="Budget">Budget<span class="cmp-renew">Renews higher after the intro term</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://hostgator.pvxt.net/aeducateweb?subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#0369FF" aria-hidden="true">DO</span><strong>DigitalOcean</strong></div></td>
+  <td data-label="Type">Cloud VPS</td>
+  <td data-label="Best for">Developers who want simple, per-hour cloud servers</td>
+  <td data-label="Skill">Expert</td>
+  <td data-label="Budget">Standard<span class="cmp-renew">Hourly billing, no contract</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://digitalocean.pxf.io/aeducateweb?subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#17939F" aria-hidden="true">WE</span><strong>WP Engine</strong></div></td>
+  <td data-label="Type">Managed WordPress</td>
+  <td data-label="Best for">Business or store WordPress sites that need premium managed hosting</td>
+  <td data-label="Skill">Beginner–mid</td>
+  <td data-label="Budget">Premium<span class="cmp-renew">Annual plates typically, no intro-price games</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://www.wqwln8trk.com/7X9SZP1PN/724Q2W6B2/?subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#D6369C" aria-hidden="true">C</span><strong>Cloudways</strong></div></td>
+  <td data-label="Type">Managed cloud VPS</td>
+  <td data-label="Best for">Growing sites and agencies that want managed cloud without the sysadmin work</td>
+  <td data-label="Skill">Mid–expert</td>
+  <td data-label="Budget">Standard<span class="cmp-renew">Hourly, pay-as-you-go</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://www.shareasale.com/u.cfm?d=889391&amp;m=75038&amp;u=3355619&amp;subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#16324F" aria-hidden="true">IS</span><strong>InterServer</strong></div></td>
+  <td data-label="Type">Shared &amp; VPS</td>
+  <td data-label="Best for">Value seekers who want stable pricing, especially a cheap VPS</td>
+  <td data-label="Skill">Mid–expert</td>
+  <td data-label="Budget">Budget<span class="cmp-renew">Low intro, then regular monthly rate (check term pricing)</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://www.jdoqocy.com/click-100952366-11145908?subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<tr>
+  <td data-label="Host"><div class="cmp-host"><span class="host-badge host-badge--sm" style="background-color:#0F9D58" aria-hidden="true">V</span><strong>Verpex</strong></div></td>
+  <td data-label="Type">Shared hosting</td>
+  <td data-label="Best for">Budget shared hosting with renewal-friendly pricing and global data centres</td>
+  <td data-label="Skill">Beginner</td>
+  <td data-label="Budget">Budget<span class="cmp-renew">Renewal-friendly pricing</span></td>
+  <td data-label="Get started"><a class="btn btn--sm btn--primary" href="https://clients.verpex.com/aff/?a_aid=refid&amp;a_aid=aeducateweb&amp;subId1=cmp-table" target="_blank" rel="sponsored nofollow noopener">Get started</a></td>
+</tr>
+<!-- PM:STATIC:END -->
             </tbody>
           </table>
         </div>
 
         <p class="fineprint">Affiliate links: buying through a link here may earn ProductMotive a commission at no extra cost to you. Pricing and features change; always check the host's current plan page.</p>
+      </div>
+    </section>
+
+    <!-- 3-Year True Hosting Cost Calculator -->
+    <section class="section" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="content-head">
+          <h2 id="calc-title">3-year hosting cost calculator</h2>
+          <p class="section-lead">The advertised price is only the first term. Compare what three years actually costs when the intro rate ends.</p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-controls">
+            <div class="calc-field">
+              <label for="calc-host">Provider</label>
+              <select id="calc-host"></select>
+            </div>
+            <div class="calc-field">
+              <label for="calc-term">Assumed intro-rate lock</label>
+              <select id="calc-term">
+                <option value="12">12 months</option>
+                <option value="24">24 months</option>
+                <option value="36">36 months (no renewal in period)</option>
+                <option value="48">48 months (no renewal in 3 years)</option>
+              </select>
+            </div>
+            <label class="calc-check"><input type="checkbox" id="calc-domain"> Include a separate domain (~$15/yr)</label>
+          </div>
+          <div class="calc-output" id="calc-output" aria-live="polite"></div>
+        </div>
+
+        <p class="fineprint">Prices checked against official provider pages or manually verified in January 2027; 3-year totals use each provider's published intro term and renewal rate as a model, not a live checkout quote. Intro offers depend on billing term and promotions — confirm current pricing on the provider's site before buying.</p>
+
+        <h3 class="calc-subhead">3-year cost at a glance</h3>
+        <div class="cmp-wrap">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>Intro /mo</th>
+                <th>Est. renewal /mo</th>
+                <th>Renewal reality</th>
+                <th>3-year total (est.)</th>
+              </tr>
+            </thead>
+            <tbody id="calc-body">
+              <!-- PM:STATIC:CALC-TABLE -->
+<tr>
+  <td data-label="Provider"><strong>Free static hosting</strong></td>
+  <td data-label="Intro /mo">$0</td>
+  <td data-label="Est. renewal /mo">$0</td>
+  <td data-label="Renewal reality">Free — nothing to renew</td>
+  <td data-label="3-year total (est.)"><strong>$0</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>Bluehost</strong></td>
+  <td data-label="Intro /mo">$3.99</td>
+  <td data-label="Est. renewal /mo">$11.49</td>
+  <td data-label="Renewal reality">Renews higher after the intro term</td>
+  <td data-label="3-year total (est.)"><strong>$143.64</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>Hostinger</strong></td>
+  <td data-label="Intro /mo">$2.99</td>
+  <td data-label="Est. renewal /mo">$16.99</td>
+  <td data-label="Renewal reality">Renews much higher after the intro term (check current promo/term)</td>
+  <td data-label="3-year total (est.)"><strong>$107.64</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>HostGator</strong></td>
+  <td data-label="Intro /mo">$3.75</td>
+  <td data-label="Est. renewal /mo">$12.79</td>
+  <td data-label="Renewal reality">Renews higher after the intro term</td>
+  <td data-label="3-year total (est.)"><strong>$135</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>DigitalOcean</strong></td>
+  <td data-label="Intro /mo">$4</td>
+  <td data-label="Est. renewal /mo">$4</td>
+  <td data-label="Renewal reality">Hourly billing, no contract</td>
+  <td data-label="3-year total (est.)"><strong>$144</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>WP Engine</strong></td>
+  <td data-label="Intro /mo">$28</td>
+  <td data-label="Est. renewal /mo">$28</td>
+  <td data-label="Renewal reality">Annual plates typically, no intro-price games</td>
+  <td data-label="3-year total (est.)"><strong>$1008</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>Cloudways</strong></td>
+  <td data-label="Intro /mo">$20</td>
+  <td data-label="Est. renewal /mo">$20</td>
+  <td data-label="Renewal reality">Hourly, pay-as-you-go</td>
+  <td data-label="3-year total (est.)"><strong>$720</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>InterServer</strong></td>
+  <td data-label="Intro /mo">$2.50</td>
+  <td data-label="Est. renewal /mo">$7</td>
+  <td data-label="Renewal reality">Low intro, then regular monthly rate (check term pricing)</td>
+  <td data-label="3-year total (est.)"><strong>$247.50</strong></td>
+</tr>
+<tr>
+  <td data-label="Provider"><strong>Verpex</strong></td>
+  <td data-label="Intro /mo">$2</td>
+  <td data-label="Est. renewal /mo">$6</td>
+  <td data-label="Renewal reality">Renewal-friendly pricing</td>
+  <td data-label="3-year total (est.)"><strong>$168</strong></td>
+</tr>
+<!-- PM:STATIC:END -->
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -320,7 +553,91 @@
           <h2 id="hosts-title">Every host, honestly</h2>
           <p class="section-lead">Pros and cons for every provider we compare, written the way you'd want them told before you pay for a year up front.</p>
         </div>
-        <div class="host-grid" id="host-grid"></div>
+        <div class="host-grid" id="host-grid" data-pm-static="true">
+          <!-- PM:STATIC:HOST-CARDS -->
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#0E7A4D" aria-hidden="true">F</span><div><h3 class="hc-name">Free static hosting</h3><p class="hc-type">Free static (CDN) · Free</p></div><span class="tag">Static sites, portfolios and simple landing pages that shouldn&#39;t cost anything</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">Cloudflare Pages, Netlify and GitHub Pages host plain HTML/CSS sites free, with free SSL and a built-in CDN.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>$0/month on generous free tiers</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Free SSL and a global CDN</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Deploy by drag-and-drop (Netlify) or git push</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>No PHP, MySQL or server-side logic</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Free tiers cap bandwidth and build minutes</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://pages.cloudflare.com?subId1=card-grid" target="_blank" rel="nofollow noopener">Host it free <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#2B65EC" aria-hidden="true">B</span><div><h3 class="hc-name">Bluehost</h3><p class="hc-type">Shared &amp; WordPress · Standard</p></div><span class="tag">WordPress beginners who want an easy first host</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">A beginner-friendly shared host with a strong WordPress focus and 24/7 support.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>One-click WordPress plus guided setup</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Free domain name and CDN on most plans</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>24/7 phone and chat support</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Renewal pricing is higher than the promo rate</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Plans get pricey once you need more resources</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://bluehost.sjv.io/aeducateweb?subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#673DE6" aria-hidden="true">H</span><div><h3 class="hc-name">Hostinger</h3><p class="hc-type">Shared, VPS &amp; Cloud · Budget</p></div><span class="tag">Great value shared hosting for small sites and beginners</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">Consistently low pricing, a modern panel and solid performance make it a strong budget pick.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Some of the lowest prices around</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Modern, fast custom control panel</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>LiteSpeed servers for snappy sites</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Support is chat-only at budget tier</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Higher tiers oversell what small sites need</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://hostinger.sjv.io/aeducateweb?subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#F18C33" aria-hidden="true">G</span><div><h3 class="hc-name">HostGator</h3><p class="hc-type">Shared hosting · Budget</p></div><span class="tag">Budget shared hosting for simple sites and small blogs</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">A familiar cPanel shared host with cheap intro plans and a long money-back window.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Low intro pricing</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>45-day money-back guarantee</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>cPanel plus free site migration</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Renewal pricing jumps</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Shared neighbours can slow you down under spikes</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://hostgator.pvxt.net/aeducateweb?subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#0369FF" aria-hidden="true">DO</span><div><h3 class="hc-name">DigitalOcean</h3><p class="hc-type">Cloud VPS · Standard</p></div><span class="tag">Developers who want simple, per-hour cloud servers</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">Predictable, transparently-priced cloud droplets for developers building real apps.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Simple pricing billed per hour</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Fast SSD droplets in many regions</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Excellent docs and an app platform</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Assumes comfort with the command line</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>No hand-holding support tier for beginners</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://digitalocean.pxf.io/aeducateweb?subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#17939F" aria-hidden="true">WE</span><div><h3 class="hc-name">WP Engine</h3><p class="hc-type">Managed WordPress · Premium</p></div><span class="tag">Business or store WordPress sites that need premium managed hosting</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">Best-in-class managed WordPress — speed, security and support at a premium.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Managed security, backups and updates</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Fast at scale for WordPress</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Staging sites and expert support</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Premium pricing</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>WordPress sites only</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://www.wqwln8trk.com/7X9SZP1PN/724Q2W6B2/?subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#D6369C" aria-hidden="true">C</span><div><h3 class="hc-name">Cloudways</h3><p class="hc-type">Managed cloud VPS · Standard</p></div><span class="tag">Growing sites and agencies that want managed cloud without the sysadmin work</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">Managed VPS on top of AWS, DigitalOcean and Google Cloud — cloud power without running a server.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Pick your cloud provider (AWS, DigitalOcean, more)</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Staging, backups and monitoring built in</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Great fit for WordPress and PHP apps</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Costs grow with usage</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Feels advanced for absolute beginners</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://www.shareasale.com/u.cfm?d=889391&amp;m=75038&amp;u=3355619&amp;subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#16324F" aria-hidden="true">IS</span><div><h3 class="hc-name">InterServer</h3><p class="hc-type">Shared &amp; VPS · Budget</p></div><span class="tag">Value seekers who want stable pricing, especially a cheap VPS</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">A no-nonsense provider with low entry pricing and affordable VPS plans.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Low entry price with published renewal rates</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Very cheap VPS plans</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Unlimited storage on standard web plans</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Older, no-frills interface</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Less hand-holding for beginners</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://www.jdoqocy.com/click-100952366-11145908?subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="host-card">
+  <div class="hc-top"><span class="host-badge" style="background-color:#0F9D58" aria-hidden="true">V</span><div><h3 class="hc-name">Verpex</h3><p class="hc-type">Shared hosting · Budget</p></div><span class="tag">Budget shared hosting with renewal-friendly pricing and global data centres</span></div>
+  <div class="hc-body">
+    <p class="hc-tagline">Cheap shared hosting with free migrations and servers on several continents.</p>
+    <ul class="reasons"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Cheap plans with renewal-friendly pricing</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Free site migration</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Data centres across multiple continents</span></li></ul>
+    <ul class="reasons tradeoffs"><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Newer provider, shorter history</span></li><li class="is-tradeoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg><span>Fewer advanced developer features</span></li></ul>
+  </div>
+  <a class="btn btn--primary match-cta" href="https://clients.verpex.com/aff/?a_aid=refid&amp;a_aid=aeducateweb&amp;subId1=card-grid" target="_blank" rel="sponsored nofollow noopener">Get started <span class="btn-arrow" aria-hidden="true">→</span></a>
+</article>
+<!-- PM:STATIC:END -->
+        </div>
       </div>
     </section>
 
@@ -446,6 +763,21 @@
       </div>
     </section>
 
+    <!-- Hosting cluster spokes -->
+    <section class="section section--tint" aria-labelledby="spokes-title">
+      <div class="container">
+        <div class="content-head">
+          <h2 id="spokes-title">Head-to-head hosting comparisons</h2>
+          <p class="section-lead">Already know the two names you're weighing? Go straight to the breakdown — or come back to the six-question quiz if you're still unsure.</p>
+        </div>
+        <ul class="spoke-list">
+          <li><a href="hosting/hostinger-vs-bluehost.html">Hostinger vs Bluehost (2026): which is better for beginners?</a></li>
+          <li><a href="hosting/cloudways-vs-wpengine.html">Cloudways vs WP Engine (2026): managed cloud or managed WordPress?</a></li>
+          <li><a href="hosting/best-wordpress-hosting.html">Best WordPress hosting for your site and budget</a></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- Final CTA -->
     <section class="section">
       <div class="container">
@@ -515,5 +847,7 @@
   <script src="assets/js/core.js" defer></script>
   <script src="assets/js/data-hosting.js" defer></script>
   <script src="assets/js/hosting.js" defer></script>
+  <script src="assets/js/cost-calculator.js" defer></script>
 </body>
 </html>
+
