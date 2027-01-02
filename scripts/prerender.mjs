@@ -40,7 +40,7 @@ if (!cfg || !Array.isArray(cfg.hosts)) {
 }
 const hosts = cfg.hosts;
 const estimates = cfg.estimates || {};
-const lastVerified = cfg.lastVerified || "December 2026";
+const lastVerified = cfg.lastVerified || "December 2027";
 
 /* 2. Helpers --------------------------------------------------------------- */
 
@@ -244,9 +244,18 @@ function renderLlmsTxt(entries) {
     "## Web hosting hub and comparisons",
     "",
     `- [Best Web Hosting Match & Comparison](${SITE}/best-web-hosting.html): 9 providers side by side, six-question scoring quiz, and 3-year cost calculator.`,
+    `- [3-Year Web Hosting Cost Calculator](${SITE}/hosting/hosting-cost-calculator.html)`,
     `- [Hostinger vs Bluehost](${SITE}/hosting/hostinger-vs-bluehost.html)`,
+    `- [Hostinger vs HostGator](${SITE}/hosting/hostinger-vs-hostgator.html)`,
     `- [Cloudways vs WP Engine](${SITE}/hosting/cloudways-vs-wpengine.html)`,
+    `- [DigitalOcean vs Cloudways](${SITE}/hosting/digitalocean-vs-cloudways.html)`,
+    `- [InterServer vs Verpex](${SITE}/hosting/interserver-vs-verpex.html)`,
     `- [Best WordPress Hosting](${SITE}/hosting/best-wordpress-hosting.html)`,
+    `- [Best Hosting for WooCommerce](${SITE}/hosting/best-hosting-for-woocommerce.html)`,
+    `- [Best VPS for Developers](${SITE}/hosting/best-vps-for-developers.html)`,
+    `- [Best Cheap Web Hosting](${SITE}/hosting/best-cheap-web-hosting.html)`,
+    `- [Guide: Shared vs VPS vs Cloud Hosting](${SITE}/guides/shared-vs-vps-vs-cloud-hosting.html)`,
+    `- [Guide: Web Hosting Renewal Prices Explained](${SITE}/guides/web-hosting-renewal-prices-explained.html)`,
     "",
     "## All indexable pages",
     ""

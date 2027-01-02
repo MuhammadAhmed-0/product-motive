@@ -102,6 +102,22 @@ window.PM_DATA = {
       href: "guides/compare-without-specs-overload.html",
       icon: "compare",
       pattern: "steps"
+    },
+    {
+      tag: "Web Hosting",
+      title: "Shared vs VPS vs cloud hosting: which do you actually need?",
+      excerpt: "Five hosting types, verified entry prices and the skill level each one expects.",
+      href: "guides/shared-vs-vps-vs-cloud-hosting.html",
+      icon: "server",
+      pattern: "rings"
+    },
+    {
+      tag: "Web Hosting",
+      title: "Why web hosting renewal prices jump — and what 3 years really costs",
+      excerpt: "Intro terms, renewal reality and how to avoid a billing shock.",
+      href: "guides/web-hosting-renewal-prices-explained.html",
+      icon: "scale",
+      pattern: "grid"
     }
   ],
 

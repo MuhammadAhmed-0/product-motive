@@ -12,9 +12,18 @@
 ## Web hosting hub and comparisons
 
 - [Best Web Hosting Match & Comparison](https://productmotive.com/best-web-hosting.html): 9 providers side by side, six-question scoring quiz, and 3-year cost calculator.
+- [3-Year Web Hosting Cost Calculator](https://productmotive.com/hosting/hosting-cost-calculator.html)
 - [Hostinger vs Bluehost](https://productmotive.com/hosting/hostinger-vs-bluehost.html)
+- [Hostinger vs HostGator](https://productmotive.com/hosting/hostinger-vs-hostgator.html)
 - [Cloudways vs WP Engine](https://productmotive.com/hosting/cloudways-vs-wpengine.html)
+- [DigitalOcean vs Cloudways](https://productmotive.com/hosting/digitalocean-vs-cloudways.html)
+- [InterServer vs Verpex](https://productmotive.com/hosting/interserver-vs-verpex.html)
 - [Best WordPress Hosting](https://productmotive.com/hosting/best-wordpress-hosting.html)
+- [Best Hosting for WooCommerce](https://productmotive.com/hosting/best-hosting-for-woocommerce.html)
+- [Best VPS for Developers](https://productmotive.com/hosting/best-vps-for-developers.html)
+- [Best Cheap Web Hosting](https://productmotive.com/hosting/best-cheap-web-hosting.html)
+- [Guide: Shared vs VPS vs Cloud Hosting](https://productmotive.com/guides/shared-vs-vps-vs-cloud-hosting.html)
+- [Guide: Web Hosting Renewal Prices Explained](https://productmotive.com/guides/web-hosting-renewal-prices-explained.html)
 
 ## All indexable pages
 
@@ -29,9 +38,18 @@
 - https://productmotive.com/guides/compare-without-specs-overload.html
 - https://productmotive.com/guides/define-what-you-need.html
 - https://productmotive.com/guides/price-and-value.html
+- https://productmotive.com/guides/shared-vs-vps-vs-cloud-hosting.html
+- https://productmotive.com/guides/web-hosting-renewal-prices-explained.html
+- https://productmotive.com/hosting/best-cheap-web-hosting.html
+- https://productmotive.com/hosting/best-hosting-for-woocommerce.html
+- https://productmotive.com/hosting/best-vps-for-developers.html
 - https://productmotive.com/hosting/best-wordpress-hosting.html
 - https://productmotive.com/hosting/cloudways-vs-wpengine.html
+- https://productmotive.com/hosting/digitalocean-vs-cloudways.html
+- https://productmotive.com/hosting/hosting-cost-calculator.html
 - https://productmotive.com/hosting/hostinger-vs-bluehost.html
+- https://productmotive.com/hosting/hostinger-vs-hostgator.html
+- https://productmotive.com/hosting/interserver-vs-verpex.html
 - https://productmotive.com/how-it-works.html
 - https://productmotive.com/privacy.html
 - https://productmotive.com/terms.html

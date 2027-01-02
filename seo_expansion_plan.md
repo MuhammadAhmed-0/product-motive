@@ -125,7 +125,7 @@ LLMs extract concise, unambiguous claims backed by numbers and trade-offs:
 * Upgrade JSON-LD on vertical hubs and `Vs.` pages to include:
   * `ItemList` listing the compared products with `position` and `name`.
   * `Article` / `WebPage` with `datePublished`, `dateModified`, and `author`/`publisher` (`@id: https://productmotive.com/#organization`).
-  * `FAQPage` answering exact conversational prompts users type into LLMs (e.g., *"Is Hostinger better than Bluehost for beginners in 2026?"*).
+  * `FAQPage` answering exact conversational prompts users type into LLMs (e.g., *"Is Hostinger better than Bluehost for beginners in 2027?"*).
 
 ---
 

@@ -450,7 +450,7 @@ window.PM_DATA.hosting = {
       budget: "premium",
       budgetTag: "Premium",
       priceClass: 3,
-      renewal: "Annual plates typically, no intro-price games",
+      renewal: "Annual plans typically, no intro-price games",
       bestFor: "Business or store WordPress sites that need premium managed hosting",
       tagline: "Best-in-class managed WordPress — speed, security and support at a premium.",
       reason: "Top-tier managed WordPress with staging, security and expert support",
@@ -631,7 +631,7 @@ window.PM_DATA.hosting = {
      introMonthly / renewalMonthly are USD per month; termMonths is the length
      of the introductory rate lock. Always confirm current rates before buying. */
   lastVerified: "January 2027 (official pages where accessible)",
-  pricingNote: "Prices checked against official provider pages or manually verified in January 2027. Intro offers depend on billing term and promotions ? confirm current rates on the provider's site before buying.",
+  pricingNote: "Prices checked against official provider pages or manually verified in January 2027. Intro offers depend on billing term and promotions — confirm current rates on the provider's site before buying.",
   estimates: {
     "free-static": { introMonthly: 0, renewalMonthly: 0, termMonths: 12, note: "Free tier stays $0 (Cloudflare Pages/Netlify). Optional paid tiers vary." },
     "bluehost": { introMonthly: 3.99, renewalMonthly: 11.49, termMonths: 36, note: "Starter (formerly Basic, now up to 10 sites). 36-mo term: $3.99/mo intro, renews $11.49/mo (12-mo: $4.99/mo intro, renews $13.79/mo). Manually verified Jan 2027." },
