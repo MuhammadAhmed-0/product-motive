@@ -17,12 +17,8 @@
   <meta name="twitter:description" content="20 practical lessons in simple Hindi: ChatGPT, Claude, Prompt Engineering, Product Video Ads, No-Code Websites, Apps & AI Automation. Zero coding required." />
   <meta name="twitter:image" content="https://i.ytimg.com/vi/NBHZBHjz0ls/hqdefault.jpg" />
   <meta name="theme-color" content="#0a101d" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-    rel="stylesheet" />
-   <!-- Meta Pixel Code -->
+
+  <!-- Meta Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -36,6 +32,12 @@
     fbq('track', 'PageView');
   </script>
   <!-- End Meta Pixel Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
   <script>
     /* =====================================================================
        QUICK CONFIGURATION — EDIT ONLY THIS BLOCK BEFORE RUNNING PAID ADS
@@ -75,8 +77,8 @@
       // 5. Urgency Timer (0 = calm trust bar; set > 0 ONLY when running a real expiring coupon!)
       urgencyBarMinutes: 0,
 
-      // 6. Ad Tracking Pixels (paste IDs only — leave "" to disable)
-      metaPixelId: "",                // e.g. "123456789012345"
+      // 6. Ad Tracking Pixels (Meta Pixel is pre-installed in <head>; paste GA4 ID if needed)
+      metaPixelId: "2033483013872413", // Active Meta Pixel ID
       ga4MeasurementId: "",           // e.g. "G-XXXXXXXXXX"
 
       // 7. Dynamic Headline Match for Ads: use ?h=office | ?h=freelancers | ?h=students | ?h=business
@@ -1822,16 +1824,188 @@
       position: absolute;
       top: 16px;
       right: 16px;
-      width: 32px;
-      height: 32px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
       border: 1px solid var(--border-light);
       background: var(--bg-soft);
       color: var(--text-dark);
-      font-weight: 800;
-      font-size: 1rem;
+      font-weight: 700;
+      font-size: 1.15rem;
+      line-height: 1;
       display: grid;
       place-items: center;
+      transition: background 0.15s ease, transform 0.15s ease;
+      z-index: 3;
+    }
+
+    .legal-close:hover {
+      background: #e2e8f0;
+      transform: scale(1.06);
+    }
+
+    /* Bespoke Exit-Intent Preview Modal Card */
+    .legal-modal.open .legal-modal-card {
+      animation: modalPop 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalPop {
+      from { opacity: 0; transform: translateY(14px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .legal-modal-card.exit-card {
+      max-width: 500px;
+      padding: 0;
+      overflow: hidden;
+      border-radius: 22px;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    .legal-modal-card.exit-card .legal-close {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      top: 14px;
+      right: 14px;
+    }
+
+    .legal-modal-card.exit-card .legal-close:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .exit-hero {
+      background:
+        radial-gradient(380px 180px at 85% 0%, rgba(249, 115, 22, 0.32), transparent 70%),
+        #0a101d;
+      padding: 28px 52px 24px 28px;
+      color: #fff;
+    }
+
+    .exit-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(249, 115, 22, 0.18);
+      border: 1px solid rgba(249, 115, 22, 0.45);
+      color: #fdba74;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .exit-hero h3 {
+      color: #fff;
+      font-size: 1.48rem;
+      line-height: 1.2;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .exit-hero p {
+      color: #cbd5e1;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .exit-body {
+      padding: 22px 28px 26px;
+      background: #fff;
+    }
+
+    .exit-previews {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .exit-lesson {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 13px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-light);
+    }
+
+    .exit-lesson-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .exit-play {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #fb923c, #ea580c);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 14px -4px rgba(234, 88, 12, 0.5);
+    }
+
+    .exit-lesson-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.3;
+    }
+
+    .exit-lesson-meta {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .exit-free-tag {
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .exit-trust {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin-top: 13px;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .exit-dismiss {
+      display: block;
+      width: 100%;
+      margin-top: 10px;
+      background: transparent;
+      border: none;
+      color: #64748b;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px;
+      text-align: center;
+    }
+
+    .exit-dismiss:hover {
+      color: var(--text-dark);
+      text-decoration: underline;
     }
 
     .review-summary-pill {
@@ -2100,6 +2274,8 @@
 </head>
 
 <body>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2033483013872413&ev=PageView&noscript=1" /></noscript>
 
   <!-- Top Trust Bar (Switches to urgency timer ONLY if urgencyBarMinutes > 0 in CONFIG) -->
   <div class="urgency-bar" id="urgencyBar" style="background:linear-gradient(90deg,#0f172a,#1e293b,#0f172a);border-bottom:1px solid rgba(255,255,255,0.08);">
@@ -2925,8 +3101,8 @@
 
   <script>
     (function () {
-      /* 1. Initialize Tracking Pixels (Meta Pixel & GA4) if configured */
-      if (CONFIG.metaPixelId) {
+      /* 1. Initialize Tracking Pixels (avoid double-init since Meta Pixel loads in <head>) */
+      if (CONFIG.metaPixelId && !window.fbq) {
         !function (f, b, e, v, n, t, s) {
           if (f.fbq) return; n = f.fbq = function () {
             n.callMethod ?
@@ -3311,6 +3487,9 @@
         btn.addEventListener('click', () => {
           const doc = LEGAL_DOCS[btn.getAttribute('data-modal')];
           if (!doc || !legalModal) return;
+          const card = legalModal.querySelector('.legal-modal-card');
+          if (card) card.classList.remove('exit-card');
+          legalTitle.style.display = '';
           legalTitle.textContent = doc.title;
           legalBody.innerHTML = doc.html;
           legalModal.classList.add('open');
@@ -3352,11 +3531,50 @@
           if (!ready || e.clientY > 12 || sessionStorage.getItem('ai_exit_shown')) return;
           sessionStorage.setItem('ai_exit_shown', '1');
           if (!legalModal) return;
-          legalTitle.textContent = 'Not Sure Yet? Try the 2 Free Preview Lectures First';
+          const card = legalModal.querySelector('.legal-modal-card');
+          if (card) card.classList.add('exit-card');
+          legalTitle.style.display = 'none';
           legalBody.innerHTML = `
-            <p>Watch <strong>"Welcome to the Course" (8:22)</strong> and <strong>"What Is AI &amp; How It Works?" (4:46)</strong> free on official Udemy before deciding — zero risk, backed by Udemy's 30-day money-back guarantee.</p>
-            <div style="margin-top:16px;">
-              <a href="${buildCheckoutUrl('exit_intent_preview')}" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block" id="exitIntentBtn">Watch Free Previews on Udemy →</a>
+            <div class="exit-hero">
+              <div class="exit-pill">Free Preview • Zero Risk</div>
+              <h3>Before You Go — Watch 2 Lessons Free</h3>
+              <p>Experience the simple Hindi teaching style directly on official Udemy before you decide to enroll.</p>
+            </div>
+            <div class="exit-body">
+              <div class="exit-previews">
+                <div class="exit-lesson">
+                  <div class="exit-lesson-left">
+                    <div class="exit-play" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div>
+                      <div class="exit-lesson-title">Welcome to the Course: What You Will Learn</div>
+                      <div class="exit-lesson-meta">Video Lesson • 8:22</div>
+                    </div>
+                  </div>
+                  <span class="exit-free-tag">Free</span>
+                </div>
+                <div class="exit-lesson">
+                  <div class="exit-lesson-left">
+                    <div class="exit-play" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div>
+                      <div class="exit-lesson-title">What Is Artificial Intelligence &amp; How It Works?</div>
+                      <div class="exit-lesson-meta">Video Lesson • 4:46</div>
+                    </div>
+                  </div>
+                  <span class="exit-free-tag">Free</span>
+                </div>
+              </div>
+              <a href="${buildCheckoutUrl('exit_intent_preview')}" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block" id="exitIntentBtn">
+                Watch Free Previews on Udemy →
+              </a>
+              <div class="exit-trust">
+                <span>★ 5.0 Rated on Udemy</span>
+                <span>• 30-Day Refund Guarantee</span>
+              </div>
+              <button type="button" class="exit-dismiss" id="exitDismissBtn">No thanks, continue reading</button>
             </div>
           `;
           const eb = document.getElementById('exitIntentBtn');
@@ -3370,6 +3588,8 @@
               ad_angle: adAngle
             });
           });
+          const ed = document.getElementById('exitDismissBtn');
+          if (ed) ed.addEventListener('click', closeModal);
           legalModal.classList.add('open');
         });
       }
