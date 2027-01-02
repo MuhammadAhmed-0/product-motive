@@ -25,7 +25,6 @@
 - https://productmotive.com/categories.html
 - https://productmotive.com/comparisons.html
 - https://productmotive.com/contact.html
-- https://productmotive.com/find-your-match.html
 - https://productmotive.com/guides.html
 - https://productmotive.com/guides/compare-without-specs-overload.html
 - https://productmotive.com/guides/define-what-you-need.html

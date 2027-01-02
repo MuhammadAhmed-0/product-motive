@@ -507,6 +507,14 @@ h3 {
 .cat-name { font-size: 1.3125rem; letter-spacing: -.025em; }
 .cat-desc { font-size: .9688rem; color: var(--ink-2); }
 .cat-examples { margin-top: auto; padding-top: 14px; font-size: .875rem; color: var(--ink-3); }
+.cat-card--planned { background: transparent; border-style: dashed; }
+.cat-card--planned .cat-icon { background: var(--surface); color: var(--ink-3); }
+.cat-card--planned .cat-name { color: var(--ink-2); }
+.cat-status {
+  font-size: .75rem; font-weight: 600; color: var(--ink-3);
+  border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px;
+  white-space: nowrap;
+}
 
 /* Hide the no-JS fallback lists once components render */
 .js [data-component] > li:not([data-rendered]) { display: none; }

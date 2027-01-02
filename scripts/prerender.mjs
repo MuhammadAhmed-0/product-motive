@@ -100,7 +100,7 @@ function renderTldr() {
     '  <div class="container">',
     '    <div class="callout tldr-box">',
     `      <p class="tldr-label" id="tldr-title">Quick verdict · Last verified ${esc(lastVerified)}</p>`,
-    "      <p>For a simple static site, Cloudflare Pages is free ($0/mo). For a budget WordPress blog, Hostinger is a strong value pick (from $2.99/mo on a long-term promo; renews much higher ? check the current term). For growing stores or agencies, Cloudways (from $20/mo, pay-as-you-go) avoids shared-server slowdowns, while WP Engine suits premium managed WordPress (from $28/mo billed annually). InterServer is cheap to start ($2.50 first month, then $7/mo on the monthly plan). Answer six questions for your exact match.</p>",
+    "      <p>For a simple static site, Cloudflare Pages is free ($0/mo). For a budget WordPress blog, Hostinger is a strong value pick (from $2.99/mo on a long-term promo; renews much higher — check the current term). For growing stores or agencies, Cloudways (from $20/mo, pay-as-you-go) avoids shared-server slowdowns, while WP Engine suits premium managed WordPress (from $28/mo billed annually). InterServer is cheap to start ($2.50 first month, then $7/mo on the monthly plan). Answer six questions for your exact match.</p>",
     "    </div>",
     "  </div>",
     "</section>"

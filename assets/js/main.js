@@ -52,8 +52,26 @@
     if (!el) return null;
 
     var link = slot(el, "link");
+    var isLive = Boolean(cat.href);
     link.textContent = cat.name;
-    link.href = cat.href || (CTA + "?category=" + encodeURIComponent(cat.id));
+
+    if (isLive) {
+      link.href = cat.href;
+    } else {
+      /* Planned verticals are shown honestly, never linked to a different tool. */
+      var label = document.createElement("span");
+      label.className = "stretched";
+      label.textContent = cat.name;
+      link.parentNode.replaceChild(label, link);
+      el.querySelector(".cat-card").classList.add("cat-card--planned");
+      var arrow = el.querySelector(".cat-arrow");
+      if (arrow) {
+        var status = document.createElement("span");
+        status.className = "cat-status";
+        status.textContent = "Coming soon";
+        arrow.parentNode.replaceChild(status, arrow);
+      }
+    }
 
     slot(el, "description").textContent = cat.description || "";
 

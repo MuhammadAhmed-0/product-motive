@@ -23,12 +23,14 @@
 window.PM_DATA = {
   ctaHref: "best-web-hosting.html",
 
+  /* Each vertical gets its own dedicated tool page (like Web Hosting).
+     Categories without `href` are planned, not scored yet. */
   categories: [
     {
       id: "web-hosting",
       name: "Web Hosting",
       description: "Shared, VPS, cloud and managed WordPress hosting for your site.",
-      examples: ["WordPress", "VPS", "Managed cloud"],
+      examples: ["WordPress", "VPS", "Managed cloud", "Live tool"],
       icon: "server",
       href: "best-web-hosting.html"
     },
@@ -102,57 +104,6 @@ window.PM_DATA = {
       pattern: "steps"
     }
   ],
-
-  /* Match flow (see assets/js/match.js) -------------------------------- */
-  matchFlow: {
-    any: {
-      id: "any",
-      name: "Any category",
-      description: "Keep it open — show me what fits best.",
-      icon: "grid"
-    },
-    priorities: [
-      { id: "reliability", label: "Reliability" },
-      { id: "ease-of-use", label: "Ease of use" },
-      { id: "value", label: "Value for money" },
-      { id: "features", label: "Feature depth" },
-      { id: "design", label: "Design & polish" },
-      { id: "support", label: "Help & support" }
-    ],
-    budgets: {
-      goods: [
-        { id: "under-100", label: "Under $100", note: "Budget-friendly" },
-        { id: "100-300", label: "$100–$300", note: "Solid mid-range" },
-        { id: "300-700", label: "$300–$700", note: "Well-equipped" },
-        { id: "700-plus", label: "$700+", note: "Premium" }
-      ],
-      subscription: [
-        { id: "free", label: "Free", note: "Free tier" },
-        { id: "under-20", label: "Under $20/mo", note: "Lean" },
-        { id: "20-60", label: "$20–$60/mo", note: "Team-ready" },
-        { id: "60-plus", label: "$60+/mo", note: "Enterprise" }
-      ]
-    },
-    budgetFor: {
-      technology: "goods",
-      "home-office": "goods",
-      travel: "goods",
-      lifestyle: "goods",
-      software: "subscription",
-      business: "subscription",
-      any: "goods"
-    },
-    useCases: {
-      default: ["Casual & everyday", "Work", "Creative", "Something else"],
-      technology: ["Everyday", "Work", "Creative", "Gaming", "Something else"],
-      "home-office": ["Working from home", "Home living", "Small spaces", "Something else"],
-      software: ["Personal use", "Team use", "Business use", "Something else"],
-      business: ["Freelance", "Startup", "Small business", "Something else"],
-      travel: ["Light travel", "Frequent flyer", "Family trips", "Something else"],
-      lifestyle: ["Fitness", "Hobbies", "Wellness", "Something else"]
-    }
-  },
-
 
   /* Hosting landing data lives in assets/js/data-hosting.js (loaded on best-web-hosting.html). */
 };

@@ -22,12 +22,12 @@
          and add the page link here too. */
   var FALLBACK_CATEGORIES = [
     { name: "Web Hosting", href: "best-web-hosting.html" },
-    { name: "Technology", href: "best-web-hosting.html" },
-    { name: "Home & Office", href: "best-web-hosting.html" },
-    { name: "Software", href: "best-web-hosting.html" },
-    { name: "Business", href: "best-web-hosting.html" },
-    { name: "Travel", href: "best-web-hosting.html" },
-    { name: "Lifestyle", href: "best-web-hosting.html" }
+    { name: "Technology", href: "categories.html" },
+    { name: "Home & Office", href: "categories.html" },
+    { name: "Software", href: "categories.html" },
+    { name: "Business", href: "categories.html" },
+    { name: "Travel", href: "categories.html" },
+    { name: "Lifestyle", href: "categories.html" }
   ];
 
   function navCategories(prefix) {
@@ -35,7 +35,7 @@
       return data.categories.map(function (c) {
         return {
           name: c.name,
-          href: prefix + (c.href || (CTA + "?category=" + encodeURIComponent(c.id)))
+          href: prefix + (c.href || "categories.html")
         };
       });
     }
